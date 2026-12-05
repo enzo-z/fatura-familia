@@ -12,6 +12,7 @@ como ler os valores. A senha **não** está aqui.
 |---|---|
 | `index.html` | Fatura mais recente |
 | `AAAA-MM/index.html` | Arquivo de cada mês |
+| `tools/staticrypt-template.html` | Tela de senha em português (sem dados) |
 
 ## Publicar um mês novo
 
@@ -20,6 +21,7 @@ como ler os valores. A senha **não** está aqui.
 
    ```bash
    npx staticrypt@3.5.4 ../fatura-src/index.html -p "<senha>" -d out --short --remember 60 \
+     -t tools/staticrypt-template.html \
      --template-title "Fatura do cartão" --template-placeholder "Senha" --template-button "Abrir" \
      --template-remember "Lembrar neste aparelho (60 dias)" --template-error "Senha incorreta" \
      --template-color-primary "#00a86b" --template-color-secondary "#04140d"
