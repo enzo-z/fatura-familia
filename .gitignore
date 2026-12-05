@@ -1,0 +1,6 @@
+# Nunca commitar o painel em texto aberto nem a senha
+*.plain.html
+src/
+.senha
+.staticrypt.json
+node_modules/
